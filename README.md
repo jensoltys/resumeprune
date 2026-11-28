@@ -113,6 +113,10 @@ npx wrangler d1 execute resume_prune --remote --command "UPDATE users SET plan='
 - Keep the source code link in the footer, or offer your users the source another way. The license asks for that.
 - No affiliate links ship in this code. The upgrade buttons use your own Stripe prices.
 
+## Built with
+
+Resume Prune is a Cloudflare Worker with a D1 database. The AI steps call Anthropic's API, using Claude Sonnet 4.6 and Claude Haiku 4.5. It uses Resend for email, Cloudflare Turnstile for the bot check, and Stripe for optional paid plans.
+
 ## Keep your copy as safe as resumeprune.com
 
 - [ ] Use a long random `JWT_SECRET`, and never reuse the one from local testing.
